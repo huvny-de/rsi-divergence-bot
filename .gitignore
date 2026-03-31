@@ -1,0 +1,49 @@
+# ── Build outputs ─────────────────────────────────────────────────────────────
+bin/
+obj/
+out/
+publish/
+
+# ── User secrets (NEVER commit tokens or API keys) ────────────────────────────
+appsettings.*.json
+!appsettings.json
+secrets.json
+
+# .NET User Secrets (stored outside repo, but just in case)
+**/Properties/launchSettings.json
+
+# ── IDE / Editor ──────────────────────────────────────────────────────────────
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# JetBrains Rider
+.idea/
+*.DotSettings.user
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# ── .NET ──────────────────────────────────────────────────────────────────────
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Test results
+TestResults/
+coverage/
+*.trx
+*.coveragexml
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+logs/
+*.log
