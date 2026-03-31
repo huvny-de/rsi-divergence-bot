@@ -3,8 +3,8 @@ namespace RSIBot.Config;
 public sealed class BotOptions
 {
     public const string Section = "Bot";
-    public string[] Symbols    { get; init; } = ["BTCUSDT", "ETHUSDT"];
-    public string[] Timeframes { get; init; } = ["15m", "1h", "4h", "1d"];
+    public string[] Symbols    { get; init; } = [];
+    public string[] Timeframes { get; init; } = [];
 }
 
 public sealed class TelegramOptions
